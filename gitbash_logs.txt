@@ -1,0 +1,296 @@
+
+Atlas@ZENDRAGON28 MINGW64 ~/OneDrive/Desktop/vs-gitbash-test
+$ git init
+Initialized empty Git repository in C:/Users/Atlas/OneDrive/Desktop/vs-gitbash-test/.git/
+
+Atlas@ZENDRAGON28 MINGW64 ~/OneDrive/Desktop/vs-gitbash-test (main)
+$ git status
+On branch main
+
+No commits yet
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        .vs/
+
+nothing added to commit but untracked files present (use "git add" to track)
+
+Atlas@ZENDRAGON28 MINGW64 ~/OneDrive/Desktop/vs-gitbash-test (main)
+$ git log --oneline
+fatal: your current branch 'main' does not have any commits yet
+
+Atlas@ZENDRAGON28 MINGW64 ~/OneDrive/Desktop/vs-gitbash-test (main)
+$ touch alpha.txt
+
+Atlas@ZENDRAGON28 MINGW64 ~/OneDrive/Desktop/vs-gitbash-test (main)
+$ echo "Hello Git on Visual Studio 2022!" > alpha.txt
+
+Atlas@ZENDRAGON28 MINGW64 ~/OneDrive/Desktop/vs-gitbash-test (main)
+$ git ststus
+git: 'ststus' is not a git command. See 'git --help'.
+
+The most similar command is
+        status
+
+Atlas@ZENDRAGON28 MINGW64 ~/OneDrive/Desktop/vs-gitbash-test (main)
+$ git status
+On branch main
+
+No commits yet
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        .vs/
+        alpha.txt
+
+nothing added to commit but untracked files present (use "git add" to track)
+
+Atlas@ZENDRAGON28 MINGW64 ~/OneDrive/Desktop/vs-gitbash-test (main)
+$ git add .
+error: open(".vs/vs-gitbash-test/FileContentIndex/f6fb5cf2-babb-49d8-b0f9-f1d0a37d155c.vsidx"): Permission denied
+error: unable to index file '.vs/vs-gitbash-test/FileContentIndex/f6fb5cf2-babb-49d8-b0f9-f1d0a37d155c.vsidx'
+fatal: adding files failed
+
+Atlas@ZENDRAGON28 MINGW64 ~/OneDrive/Desktop/vs-gitbash-test (main)
+$ ^C
+
+Atlas@ZENDRAGON28 MINGW64 ~/OneDrive/Desktop/vs-gitbash-test (main)
+$ touch .gitignore
+
+Atlas@ZENDRAGON28 MINGW64 ~/OneDrive/Desktop/vs-gitbash-test (main)
+$ echo ".vs/" >> .gitignore
+
+Atlas@ZENDRAGON28 MINGW64 ~/OneDrive/Desktop/vs-gitbash-test (main)
+$ cat .gitignore
+.vs/
+
+Atlas@ZENDRAGON28 MINGW64 ~/OneDrive/Desktop/vs-gitbash-test (main)
+$ git status
+On branch main
+
+No commits yet
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        .gitignore
+        alpha.txt
+
+nothing added to commit but untracked files present (use "git add" to track)
+
+Atlas@ZENDRAGON28 MINGW64 ~/OneDrive/Desktop/vs-gitbash-test (main)
+$ git add .
+warning: in the working copy of '.gitignore', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'alpha.txt', LF will be replaced by CRLF the next time Git touches it
+
+Atlas@ZENDRAGON28 MINGW64 ~/OneDrive/Desktop/vs-gitbash-test (main)
+$ git commit -m "build: set the basic projetc structure and add initial files
+>
+> ^C
+
+Atlas@ZENDRAGON28 MINGW64 ~/OneDrive/Desktop/vs-gitbash-test (main)
+$ git stauts
+git: 'stauts' is not a git command. See 'git --help'.
+
+The most similar command is
+        status
+
+Atlas@ZENDRAGON28 MINGW64 ~/OneDrive/Desktop/vs-gitbash-test (main)
+$ git status
+On branch main
+
+No commits yet
+
+Changes to be committed:
+  (use "git rm --cached <file>..." to unstage)
+        new file:   .gitignore
+        new file:   alpha.txt
+
+
+Atlas@ZENDRAGON28 MINGW64 ~/OneDrive/Desktop/vs-gitbash-test (main)
+$ git commit -m "build: set the basic project structure and add initial files
+>
+> Initialize the sample project directory as a Git repository and integrate Git Bash and set it as the default developer terminal on Visual Studio 2022 to allow Git-GitHub workflows for future projects. Add .gitignore file to avoid tracking .vs/ which is the provate working directory of Visual Studio 2022.
+>
+> git commit -m "build: set the basic project structure and add initial files
+
+Initialize the sample project directory as a Git repository and integrate Git Bash and set it as the default developer terminal on Visual Studio 2022 to allow Git-GitHub workflows for future projects. Add .gitignore file to avoid tracking .vs/ which is the provate working directory of Visual Studio 2022.
+^C
+
+Atlas@ZENDRAGON28 MINGW64 ~/OneDrive/Desktop/vs-gitbash-test (main)
+$ git commit -m "build: set the basic project structure and add initial files
+
+Initialize the sample project directory as a Git repository and integrate Git Bash and set it as the default developer terminal on Visual Studio 2022 to allow Git-GitHub workflows for future projects. Add .gitignore file to avoid tracking .vs/ which is the provate working directory of Visual Studio 2022.
+^C
+
+Atlas@ZENDRAGON28 MINGW64 ~/OneDrive/Desktop/vs-gitbash-test (main)
+$ git commit -m "build: set the basic project structure and add initial files
+>
+> Initialize the sample project directory as a Git repository and integrate Git Bash and set it as the default developer terminal on Visual Studio 2022 to allow Git-GitHub workflows for future projects. Add .gitignore file to avoid tracking .vs/ which is the private working directory of Visual Studio 2022.
+>
+> video: How I version control with Git (Best Practices) | Embedded System Project Series #8 by Artful Bytes"
+Author identity unknown
+
+*** Please tell me who you are.
+
+Run
+
+  git config --global user.email "you@example.com"
+  git config --global user.name "Your Name"
+
+to set your account's default identity.
+Omit --global to set the identity only in this repository.
+
+fatal: unable to auto-detect email address (got 'Atlas@ZENDRAGON28.(none)')
+
+Atlas@ZENDRAGON28 MINGW64 ~/OneDrive/Desktop/vs-gitbash-test (main)
+$ git config --global user.email "ankitasivaramakrishnan@gmail.com"
+
+Atlas@ZENDRAGON28 MINGW64 ~/OneDrive/Desktop/vs-gitbash-test (main)
+$ git config --global user.name "Ankita Sivaramakrishnan"
+
+Atlas@ZENDRAGON28 MINGW64 ~/OneDrive/Desktop/vs-gitbash-test (main)
+$ git status
+On branch main
+
+No commits yet
+
+Changes to be committed:
+  (use "git rm --cached <file>..." to unstage)
+        new file:   .gitignore
+        new file:   alpha.txt
+
+
+Atlas@ZENDRAGON28 MINGW64 ~/OneDrive/Desktop/vs-gitbash-test (main)
+$ git config --global user.email
+ankitasivaramakrishnan@gmail.com
+
+Atlas@ZENDRAGON28 MINGW64 ~/OneDrive/Desktop/vs-gitbash-test (main)
+$ git config --global user.name
+Ankita Sivaramakrishnan
+
+Atlas@ZENDRAGON28 MINGW64 ~/OneDrive/Desktop/vs-gitbash-test (main)
+$ git status
+On branch main
+
+No commits yet
+
+Changes to be committed:
+  (use "git rm --cached <file>..." to unstage)
+        new file:   .gitignore
+
+Atlas@ZENDRAGON28 MINGW64 ~/OneDrive/Desktop/vs-gitbash-test (main)
+$ git config --global user.email
+ankitasivaramakrishnan@gmail.com
+
+Atlas@ZENDRAGON28 MINGW64 ~/OneDrive/Desktop/vs-gitbash-test (main)
+$ git config --global user.name
+Ankita Sivaramakrishnan
+
+Atlas@ZENDRAGON28 MINGW64 ~/OneDrive/Desktop/vs-gitbash-test (main)
+$ git status
+On branch main
+
+No commits yet
+
+Changes to be committed:
+  (use "git rm --cached <file>..." to unstage)
+        new file:   .gitignore
+        new file:   alpha.txt
+
+
+Atlas@ZENDRAGON28 MINGW64 ~/OneDrive/Desktop/vs-gitbash-test (main)
+$ git log --oneline
+fatal: your current branch 'main' does not have any commits yet
+
+Atlas@ZENDRAGON28 MINGW64 ~/OneDrive/Desktop/vs-gitbash-test (main)
+$ git add .
+
+Atlas@ZENDRAGON28 MINGW64 ~/OneDrive/Desktop/vs-gitbash-test (main)
+$ git status
+On branch main
+
+No commits yet
+
+Changes to be committed:
+  (use "git rm --cached <file>..." to unstage)
+        new file:   .gitignore
+        new file:   alpha.txt
+
+
+Atlas@ZENDRAGON28 MINGW64 ~/OneDrive/Desktop/vs-gitbash-test (main)
+$ git commit -m "build: set the basic project structure and add initial files
+>
+> Initialize the sample project directory as a Git repository and integrate Git Bash and set it as the default developer terminal on Visual Studio 2022 to allow for Git_gitHub workflows for future projects. Add .gitignore file to avoid tracking .vs/ which is the private working directory of Visual Studio 2022.
+>
+> video: How I version control with Git (Best Practices) | Embedded System Project Series #8 by Artfu^C
+
+Atlas@ZENDRAGON28 MINGW64 ~/OneDrive/Desktop/vs-gitbash-test (main)
+$ git status
+On branch main
+
+No commits yet
+
+Changes to be committed:
+  (use "git rm --cached <file>..." to unstage)
+        new file:   .gitignore
+        new file:   alpha.txt
+
+Atlas@ZENDRAGON28 MINGW64 ~/OneDrive/Desktop/vs-gitbash-test (main)
+$ git commit -m "build: set the basic project structure and add initial files
+>
+> Initialize the sample project directory as a Git repository and integrate Git Bash as the default developer terminal on Visual Studio 2022 to allow for Git-GitHub workflows for future projects. Add .gitignore file to avoid tracking .vs/ which is the private working directory of Visual Studio 2022.
+>
+> video: How I version control with Git (Best Practices) | Embedded System Project Series #8 by Artful Bytes"
+[main (root-commit) ad33d35] build: set the basic project structure and add initial files
+ 2 files changed, 2 insertions(+)
+ create mode 100644 .gitignore
+ create mode 100644 alpha.txt
+
+Atlas@ZENDRAGON28 MINGW64 ~/OneDrive/Desktop/vs-gitbash-test (main)
+$ git status
+On branch main
+nothing to commit, working tree clean
+
+Atlas@ZENDRAGON28 MINGW64 ~/OneDrive/Desktop/vs-gitbash-test (main)
+$ git log --oneline
+ad33d35 (HEAD -> main) build: set the basic project structure and add initial files
+
+Atlas@ZENDRAGON28 MINGW64 ~/OneDrive/Desktop/vs-gitbash-test (main)
+$ git log -l
+error: switch `l' requires a value
+
+Atlas@ZENDRAGON28 MINGW64 ~/OneDrive/Desktop/vs-gitbash-test (main)
+$ git log -1
+commit ad33d35e885463692a17a76884db7d832dc497d6 (HEAD -> main)
+Author: Ankita Sivaramakrishnan <ankitasivaramakrishnan@gmail.com>
+Date:   Sat Jan 31 12:51:06 2026 +0530
+
+    build: set the basic project structure and add initial files
+
+    Initialize the sample project directory as a Git repository and integrate Git Bash as the default developer terminal on Visual Studio 2022 to allow for Git-GitHub workflows for future projects. Add .gitignore file to avoid tracking .vs/ which is the private working directory of Visual Studio 2022.
+
+    video: How I version control with Git (Best Practices) | Embedded System Project Series #8 by Artful Bytes
+
+Atlas@ZENDRAGON28 MINGW64 ~/OneDrive/Desktop/vs-gitbash-test (main)
+$ git remote add origin https://github.com/thecerebralcosmocrat/vs-gitbash-test.git
+
+Atlas@ZENDRAGON28 MINGW64 ~/OneDrive/Desktop/vs-gitbash-test (main)
+$ git branch -M main
+
+Atlas@ZENDRAGON28 MINGW64 ~/OneDrive/Desktop/vs-gitbash-test (main)
+$ git push -u origin main
+Enumerating objects: 4, done.
+Counting objects: 100% (4/4), done.
+Delta compression using up to 20 threads
+Compressing objects: 100% (2/2), done.
+Writing objects: 100% (4/4), 576 bytes | 288.00 KiB/s, done.
+Total 4 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+To https://github.com/thecerebralcosmocrat/vs-gitbash-test.git
+ * [new branch]      main -> main
+branch 'main' set up to track 'origin/main'.
+
+Atlas@ZENDRAGON28 MINGW64 ~/OneDrive/Desktop/vs-gitbash-test (main)
+$ touch gitbash_logs.txt
+
+Atlas@ZENDRAGON28 MINGW64 ~/OneDrive/Desktop/vs-gitbash-test (main)
+$ notepad gitbash_logs.txt
